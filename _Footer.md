@@ -35,6 +35,6 @@ lokalt:    file:///H:/Users/B2/Videos/Video%20of%20Space%20Journey%20of%20neares
 
 [π related formulas](https://www.google.com/search?q=%CF%80+related+formulas&sca_esv=e065bd0726b76230&sxsrf=ANbL-n6e7tJGr11eEpPUjQizkcFsLHUzSg%3A1770989907359&ei=UymPabbMFfPp7M8PhrHdSA&biw=1240&bih=559&oq=%CF%80+related+formuulas&gs_lp=Egxnd3Mtd2l6LXNlcnAiFM-AIHJlbGF0ZWQgZm9ybXV1bGFzKgIIADIJECEYoAEYChgqSLlFULQFWIcvcAF4AJABAJgBU6AB8AiqAQIxOLgBAcgBAPgBAZgCE6ACjgrCAg0QABiABBiwAxhDGIoFwgIIEAAYgAQYsAPCAhcQLhiABBiwAxjHARjIAxiOBRivAdgBAcICDhAuGIAEGLADGMgD2AEBwgIFEAAYgATCAgoQABiABBhDGIoFwgIGEAAYFhgewgIKEAAYFhgKGCoYHsICBRAAGO8FwgIIEAAYgAQYogTCAgUQIRifBZgDAIgGAZAGFLoGBggBEAEYCJIHAjE5oAfQWbIHAjE4uAf6CcIHCDAuNS4xMS4zyAdrgAgA&sclient=gws-wiz-serp&zx=1770989918760&no_sw_cr=1)
 
-[Planck constant](https://en.wikipedia.org/wiki/Planck_constant)
+[Planck constant](https://en.wikipedia.org/wiki/Planck_constant)  6.62607015 × 10-34 m² kg / s
 
 
