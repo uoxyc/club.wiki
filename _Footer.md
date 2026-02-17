@@ -7,7 +7,15 @@
 [<img width="500" height="334" alt="image" src="https://github.com/user-attachments/assets/94b9dd56-054f-4f7f-bca4-228489bfcb80" />
 ](https://en.wikipedia.org/wiki/Early_Cyrillic_alphabet)
 
-<img width="250" height="407" alt="image" src="https://github.com/user-attachments/assets/0d629d00-c962-4b09-8991-614c7a8fff2d" />
+[<img width="250" height="407" alt="image" src="https://github.com/user-attachments/assets/0d629d00-c962-4b09-8991-614c7a8fff2d" />
+](https://en.wikipedia.org/wiki/Magnetic_field)
 
+[<img width="330" height="330" alt="image" src="https://github.com/user-attachments/assets/a5336663-56f7-4fb9-a063-14a085e1a440" />
+](https://en.wikipedia.org/wiki/Magnetic_field)
 
-<img width="330" height="135" alt="image" src="https://github.com/user-attachments/assets/3aab34d2-3fb0-4c43-ae2c-29fdcc6d1e77" />
+[<img width="330" height="135" alt="image" src="https://github.com/user-attachments/assets/3aab34d2-3fb0-4c43-ae2c-29fdcc6d1e77" />
+](https://en.wikipedia.org/wiki/Magnetic_flux)
+
+In physics, specifically electromagnetism, the magnetic flux through a surface is the surface integral of the normal component of the magnetic field B over that surface. It is usually denoted Φ or ΦB.
+
+<img width="98" height="44" alt="image" src="https://github.com/user-attachments/assets/c36c64e2-4e59-4f21-84cd-276afb9c08d4" />
