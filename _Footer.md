@@ -37,4 +37,7 @@ lokalt:    file:///H:/Users/B2/Videos/Video%20of%20Space%20Journey%20of%20neares
 
 [Planck constant](https://en.wikipedia.org/wiki/Planck_constant)  6.62607015 × 10-34 m² kg / s
 
+Просвечивающая электронная микроскопия (Veritasium)
 
+[<img width="1071" height="745" alt="image" src="https://github.com/user-attachments/assets/8b4c7249-4b2d-4a90-9a61-311990677aa3" />
+](https://www.youtube.com/watch?v=zRYLm8GY4II&t=889s)
