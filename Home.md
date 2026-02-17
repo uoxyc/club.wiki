@@ -1,5 +1,14 @@
 [Welcome to the club БУКВИЦА ʚଓ wiki!](https://github.com/uoxyc/club/wiki/Home)
 
+I.B.∂
+
+
+[∂ Partial_differential](https://en.wikipedia.org/wiki/Partial_differential)
+
+*მ*
+
+[De (Д д; italics: Д д or Д д; italics: Д д) is a letter of the Cyrillic script.](https://en.wikipedia.org/wiki/De_(Cyrillic))
+
 bucvica_clubი
 
 <img width="1824" height="501" alt="image" src="https://github.com/user-attachments/assets/0cdc5470-01e2-48fa-b7a0-45b42c6201ee" />
