@@ -31,3 +31,22 @@ Version 0.1.0.
    I had this hosted at http://markkness.net
    (and still do) but GitHub is a better place for it now.
 
+___
+___
+
+Atomic Spectral footer:
+
+https://atomic-spectra.net/spectrum.php?elem=In|Ga|N
+
+<img width="1919" height="625" alt="image" src="https://github.com/user-attachments/assets/40ae2efe-5a07-4652-9fa1-1c8dfd541bbf" />
+
+Made by d'bARgAVelid3e.I
+
+https://atomic-spectra.net/spectrum.php?elem=Ba@2|Ra@1|Dy@2|W@2|He@1|Li@1|Zr@1|As@1|U@1|Ir@1|Au@1|Cl@1|Y@1|Mo@1|Y2O3:Eu(III)@1|Ru@1|Ce@2|La@1|O@1|V@1|I@1|Ni
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5c336c87-cb71-4be2-84d1-b1af6efd3eaa" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/feea012f-1b10-471b-a2d5-d6ba99d5bc70" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/910ed270-3067-409d-ba9b-1d623b7776d1" />
+
+___
+___
